@@ -1,0 +1,2 @@
+#!/bin/bash
+/usr/bin/python3 /Users/stoffer/outlook-availability/availability_menubar.py
